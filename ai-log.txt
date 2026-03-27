@@ -1,0 +1,13 @@
+AI LOG
+
+Prompt used for apology generation:
+"Write one short customer apology message for an order delay caused by weather. Mention the customer's name, city, and weather condition. Keep it professional, human, and under 35 words."
+
+Parallel fetching logic:
+- Implemented using Promise.allSettled so all city weather calls run concurrently.
+- This prevents one failed API call from stopping the others.
+
+Error handling logic:
+- Each weather request is wrapped in try/catch.
+- Invalid cities are logged to the console and returned as error objects.
+- The script continues processing valid cities and writes the final orders.json safely.

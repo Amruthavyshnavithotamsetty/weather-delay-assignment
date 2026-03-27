@@ -1,0 +1,14 @@
+{
+  "name": "weather-delay",
+  "version": "1.0.0",
+  "description": "Checks order cities for bad weather, marks delayed orders, and generates apology messages.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "openai": "^4.56.0"
+  }
+}

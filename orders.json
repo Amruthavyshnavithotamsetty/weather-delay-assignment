@@ -1,0 +1,36 @@
+[
+  {
+    "order_id": "1001",
+    "customer": "Alice Smith",
+    "city": "New York",
+    "status": "Pending",
+    "error": "Invalid API key. Please see https://openweathermap.org/faq#error401 for more info.",
+    "weather_main": "Clouds",
+    "weather_description": "overcast clouds"
+  },
+  {
+    "order_id": "1002",
+    "customer": "Bob Jones",
+    "city": "Mumbai",
+    "status": "Pending",
+    "error": "Invalid API key. Please see https://openweathermap.org/faq#error401 for more info.",
+    "weather_main": "Smoke",
+    "weather_description": "smoke"
+  },
+  {
+    "order_id": "1003",
+    "customer": "Charlie Green",
+    "city": "London",
+    "status": "Pending",
+    "error": "Invalid API key. Please see https://openweathermap.org/faq#error401 for more info.",
+    "weather_main": "Clouds",
+    "weather_description": "overcast clouds"
+  },
+  {
+    "order_id": "1004",
+    "customer": "InvalidCity123",
+    "city": "InvalidCity123",
+    "status": "Pending",
+    "error": "city not found"
+  }
+]
